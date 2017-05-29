@@ -40,3 +40,7 @@ Serwer nasłuchuje na połączenia od klientów na dwóch stałych portach. Jedn
 - połączenia są realizowane za pomocą protokołu TCP
 - pliki są przesyłane z wykorzystaniem zestawu znaków w standardzie unicode
 - udostępniany katalog może zostać zdefiniowany jako parametr przy uruchamianiu serwera
+
+Projekt składa się z 2 pakietów klas – jeden pakiet przeznaczony na serwer drugi na klienta. 
+Klient posiada interfejs graficzny zbudowany w bibliotece swing oraz klasę konfiguracyjną w której są ustawiane parametry połączeniowe. 
+Serwer posiada klasę odpowiedzialną za kodowanie, parsowanie i obsługę wątków.
